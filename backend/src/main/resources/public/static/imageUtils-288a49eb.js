@@ -1,0 +1,1 @@
+import{a as t}from"./globalStyles-aa084946.js";import{r as a}from"./index-946f68f2.js";const o=a([]);function i(){t.getImageList().then(e=>{o.value=e}).catch(e=>{console.error(e.message)})}export{i as f};
